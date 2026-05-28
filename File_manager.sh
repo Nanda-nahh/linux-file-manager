@@ -5,7 +5,8 @@ do
     echo "File Manager"
     echo "1. Create File"
     echo "2. create Directory"
-    echo "3.exit"
+    echo "3. Delete File"
+    echo "4. Exit"
 
     read -p "Enter your choice: " choice
     case $choice in
@@ -24,7 +25,19 @@ do
                 ;;
 
             3)
-                echo "Exit"
+
+                read -p "Enter file name to delete: " filename
+                if [ -f "$filename" ]
+                then
+                    rm $filename
+                    echo "File removed successfully"
+                else
+                    echo "File does not exist"
+                fi
+                ;;
+            4)
+                
+                echo "exit..."
                 break
                 ;;
 
