@@ -86,10 +86,10 @@ chmod +x file_manager.sh
 - user input
 - Linux commands
 - automation scripting
+- Delete files
 
 ## Future Improvements
 
-- Delete files
 - Rename files
 - Copy files
 - Move files
